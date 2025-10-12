@@ -6,23 +6,23 @@ const questions = [
   },
   {
     question: "What process do plants use to make food?",
-    options: ["Photosynthesis", "Respiration", "Transpiration", "Germination", "Fermentation"],
-    answer: 0
+    options: ["Respiration", "Photosynthesis", "Transpiration", "Germination", "Fermentation"],
+    answer: 1
   },
   {
     question: "What is the capital of France?",
-    options: ["Paris", "London", "Rome", "Berlin"],
-    answer: 0
+    options: ["London", "Rome", "Paris", "Berlin"],
+    answer: 2
   },
   {
     question: "Which gas do humans need to breathe to survive?",
-    options: ["Oxygen", "Carbon Dioxide", "Nitrogen", "Hydrogen"],
-    answer: 0
+    options: ["Carbon Dioxide", "Nitrogen", "Oxygen", "Hydrogen"],
+    answer: 2
   },
   {
     question: "Who invented the light bulb?",
-    options: ["Thomas Edison", "Nikola Tesla", "Albert Einstein", "Alexander Graham Bell"],
-    answer: 0
+    options: ["Nikola Tesla", "Thomas Edison", "Albert Einstein", "Alexander Graham Bell"],
+    answer: 1
   }
 ];
 
